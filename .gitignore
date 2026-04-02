@@ -1,0 +1,42 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Local downloads and logs (personal archives)
+downloads/
+downloads_test/
+**/failed_posts.log
+
+# Run history (can include permalinks / paths)
+status.csv
+**/status.csv
+
+# Reddit export CSVs — do not commit personal data
+saved_posts.csv
+post_votes.csv
+saved_comments.csv
+
+# Environment / secrets
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
